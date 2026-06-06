@@ -1,0 +1,118 @@
+.root{
+    --main-blue:#6a87af;
+}
+
+header{
+background-color: #f0f0f0;
+width: 100%;
+position: fixed;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 10px;
+}
+.logo{
+    text-decoration: none;
+    color: rgb(12, 12, 89);
+    font-family: Arial, Helvetica, sans-serif;
+   font-size:1.8em; 
+   font-weight: 800;
+  
+}
+.navigation a{
+    text-decoration: none;
+    color: rgb(12, 12, 89);
+    font-family: Arial, Helvetica, sans-serif;
+   font-size: 1em;
+   font-weight: 300;
+   margin: 10px;
+   margin-right: 5px;
+}
+.navigation a :hover{
+color: rgb(141, 141, 239);
+}
+h1{
+   color: rgb(0, 0, 196);
+   font: 400;
+   
+}
+.m{
+    background-image: url("616-6164272_all-programming-languages-logo-hd-png-download.png");
+background-size: cover;
+background-repeat: no-repeat;
+background-position:center;
+background-attachment: fixed;
+width: 100%;
+height: 100vh;
+display: flex;
+justify-content: center;
+}
+.main-btn{
+    border-radius: 70px;
+    border: 40px;
+    background-color: blue;
+    text-decoration: none;
+    color: aliceblue;
+    display: inline-block;
+}
+.main-btn:hover{
+    background-color: aqua;
+    color: black;
+    text-decoration: solid;
+}
+
+.button{
+    color: #da46cb;
+}
+.button:hover{
+    color: #000000;
+}
+.batton{
+    color: #0b129d;
+}
+.batton:hover{
+    color: #000000;
+}
+.bitton{
+    color: #3150eb;
+}
+.bitton:hover{
+    color: #000000;
+}.botton{
+    color: #0077ff;
+}
+.botton:hover{
+    color: #000000;
+}
+.title{
+    background: #afeeae;
+background: radial-gradient(circle, rgb(238, 227, 174) 0%, rgba(148, 187, 233, 1) 100%);
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    color: var(--main-blue);
+    font-size: 30px;
+    font-weight: 800;
+}
+.content{
+    background: #94BBE9;
+background: radial-gradient(circle, rgba(148, 187, 233, 1) 0%, rgba(148, 233, 148, 1) 100%);
+            display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+}
+.card{
+     background: #afeeae;
+background: radial-gradient(circle, rgb(238, 227, 174) 0%, rgba(148, 187, 233, 1) 100%);
+     border-radius: 50px;
+    padding: 10px;
+    margin: 20px;
+    box-shadow: rgba(1, 1, 1,15%);
+    width: 22em;
+}
+.div{
+     background: #afeeae;
+background: radial-gradient(circle, rgb(238, 227, 174) 0%, rgba(148, 187, 233, 1) 100%);
+}
